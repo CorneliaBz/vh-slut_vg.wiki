@@ -5,7 +5,7 @@ Här är din handbok för vidareutvecklingen av Gitty Café.
 Skapas nya html sidor ska koden följa samma struktur som tidigare sidor. <br>
 Samma textfärger, rubrikstorlekar och fonter ska också användas för att fortsätta hålla ett enhetligt tema. 
 
-## Classer
+## Klasser
 **.active** används endast till navigationen för att tydlig visa vilken sida användaren är på. Skapas nya sidor ska .active klassen läggas på den nya sidan när den sidan är aktiv. 
 
 **.content** används till all text-innehåll som står i bodyn. 
